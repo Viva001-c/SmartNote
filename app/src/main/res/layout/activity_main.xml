@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/titleInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Document title"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="12dp"
+        android:background="@android:color/transparent"
+        android:inputType="text" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#EEEEEE"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/formattingToolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="4dp">
+            <!-- Buttons added programmatically are also fine, but we declare the common ones here -->
+            <Button android:id="@+id/btnBold" style="@style/ToolbarBtn" android:text="B" android:textStyle="bold"/>
+            <Button android:id="@+id/btnItalic" style="@style/ToolbarBtn" android:text="I" android:textStyle="italic"/>
+            <Button android:id="@+id/btnUnderline" style="@style/ToolbarBtn" android:text="U"/>
+            <Button android:id="@+id/btnStrike" style="@style/ToolbarBtn" android:text="S"/>
+            <Button android:id="@+id/btnSizeUp" style="@style/ToolbarBtn" android:text="A+"/>
+            <Button android:id="@+id/btnSizeDown" style="@style/ToolbarBtn" android:text="A-"/>
+            <Button android:id="@+id/btnTextColor" style="@style/ToolbarBtn" android:text="Color"/>
+            <Button android:id="@+id/btnHighlight" style="@style/ToolbarBtn" android:text="Highlight"/>
+            <Button android:id="@+id/btnAlignLeft" style="@style/ToolbarBtn" android:text="⇤"/>
+            <Button android:id="@+id/btnAlignCenter" style="@style/ToolbarBtn" android:text="⇔"/>
+            <Button android:id="@+id/btnAlignRight" style="@style/ToolbarBtn" android:text="⇥"/>
+            <Button android:id="@+id/btnH1" style="@style/ToolbarBtn" android:text="H1"/>
+            <Button android:id="@+id/btnH2" style="@style/ToolbarBtn" android:text="H2"/>
+            <Button android:id="@+id/btnBullet" style="@style/ToolbarBtn" android:text="•List"/>
+            <Button android:id="@+id/btnNumber" style="@style/ToolbarBtn" android:text="1.List"/>
+            <Button android:id="@+id/btnIndentIn" style="@style/ToolbarBtn" android:text="⇥In"/>
+            <Button android:id="@+id/btnIndentOut" style="@style/ToolbarBtn" android:text="⇤Out"/>
+            <Button android:id="@+id/btnLineSpacing" style="@style/ToolbarBtn" android:text="Spacing"/>
+            <Button android:id="@+id/btnUndo" style="@style/ToolbarBtn" android:text="Undo"/>
+            <Button android:id="@+id/btnRedo" style="@style/ToolbarBtn" android:text="Redo"/>
+            <Button android:id="@+id/btnFind" style="@style/ToolbarBtn" android:text="Find"/>
+            <Button android:id="@+id/btnWordCount" style="@style/ToolbarBtn" android:text="Count"/>
+            <Button android:id="@+id/btnInsertImage" style="@style/ToolbarBtn" android:text="Image"/>
+            <Button android:id="@+id/btnInsertTable" style="@style/ToolbarBtn" android:text="Table"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <EditText
+            android:id="@+id/editor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="400dp"
+            android:gravity="top|start"
+            android:padding="16dp"
+            android:background="@android:color/transparent"
+            android:inputType="textMultiLine|textCapSentences"
+            android:hint="Start speaking, scanning, or typing..." />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="#DDDDDD">
+
+        <Button
+            android:id="@+id/btnMic"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🎤 Speak" />
+
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📷 Scan" />
+
+        <Button
+            android:id="@+id/btnExport"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⬇ Export .docx" />
+    </LinearLayout>
+
+</LinearLayout>
